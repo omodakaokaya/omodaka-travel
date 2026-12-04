@@ -232,6 +232,14 @@
             color: #5c6863 !important
         }
 
+        /* Make the supplementary text in introduction boxes 5–8 readable over their backgrounds. */
+        .event-photo-5 .meta,
+        .event-photo-6 .meta,
+        .event-photo-7 .meta,
+        .event-photo-8 .meta {
+            color: #fff !important;
+        }
+
         .source {
             font-size: 18px;
             color: #79521f !important;
@@ -576,7 +584,7 @@
             margin-bottom: 8px;
             border-radius: 999px;
             background: #f2e8d8;
-            color: #000000;
+            color: #76501f;
             font-size: 12px;
             font-weight: 700
         }
@@ -628,7 +636,7 @@
         .route-card { background:#fff; color:#17201d; border:1px solid #e3e0d8; border-radius:15px; padding:22px; margin:18px 0; box-shadow:0 8px 24px rgba(0,0,0,.2); }
         .route-card h3 { color:#17201d; margin:4px 0 8px; }
         .route-card p, .route-card li { color:#28332f; }
-        .route-tag { display:inline-block; color:#000000; background:#f2e8d8; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; }
+        .route-tag { display:inline-block; color:#79521f; background:#f2e8d8; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:700; }
         .route-links { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:12px; }
         .route-links a { color:#8b5e20; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
         @media(max-width:800px) { .event-grid,.tip-grid { grid-template-columns:1fr; } .event-card { padding:18px; } }
@@ -802,6 +810,15 @@ article[class^="event-photo-"] > p:first-of-type {
 }
 </style>
 
+<style>
+/* Color only the "<span class="official-label">公式情報：</span>" label yellow; keep linked text white. */
+.source .official-label { color: #ffeb3b !important; }
+.source a { color: #fff !important; }
+
+        /* Make the OMODAKA fireworks-trip label text black. */
+        .route-card .route-tag { color: #000 !important; }
+
+    </style>
 </head>
 <body>
     <header><div class="wrap"><nav><div class="brand">OMODAKA</div></nav></div></header>
@@ -822,7 +839,7 @@ article[class^="event-photo-"] > p:first-of-type {
             <div class="wrap">
                 <h2 class="nav-title">他のテーマページへ</h2>
                 <div class="nav-grid">
-                    <a class="nav-item" href="01-highlandl.html">高原・絶景</a><a class="nav-item" href="02-activity.html">アクティビティ</a><a class="nav-item" href="03-ski-skate.html">スキー・スケート</a><a class="nav-item" href="04-golf.html">高原ゴルフ</a><a class="nav-item" href="05-kiminonawa.html">君の名は</a><a class="nav-item" href="06-onsen.html">日帰り温泉</a><a class="nav-item" href="07-suwa-belief.html">古代諏訪信仰</a><a class="nav-item" href="08-jomon.html">縄文世界</a><a class="nav-item" href="09-silk-okaya.html">シルク岡谷</a><a class="nav-item current" href="10-suwa-fireworks.html">諏訪の花火と祭り</a><a class="nav-item" href="11-nakasendo-juku.html">中山道・初期中山道</a><a class="nav-item" href="12-matsumoto-azumino.html">松本・安曇野</a><a class="nav-item" href="13-takato.html">高遠の歴史・文化と桜</a><a class="nav-item" href="14-food.html">信州の食</a><a class="nav-item" href="15-shopping.html">ショッピング</a><a class="nav-item" href="16-suwa-sake.html">諏訪の地酒</a></div>
+                    <a class="nav-item" href="01-highland.html">高原・絶景</a><a class="nav-item" href="02-activity.html">アクティビティ</a><a class="nav-item" href="03-ski-skate.html">スキー・スケート</a><a class="nav-item" href="04-golf.html">高原ゴルフ</a><a class="nav-item" href="05-kiminonawa.html">君の名は</a><a class="nav-item" href="06-onsen.html">日帰り温泉</a><a class="nav-item" href="07-suwa-belief.html">古代諏訪信仰</a><a class="nav-item" href="08-jomon.html">縄文世界</a><a class="nav-item" href="09-silk-okaya.html">シルク岡谷</a><a class="nav-item current" href="10-suwa-fireworks.html">諏訪の花火と祭り</a><a class="nav-item" href="11-nakasendo-juku.html">中山道・初期中山道</a><a class="nav-item" href="12-matsumoto-azumino.html">松本・安曇野</a><a class="nav-item" href="13-takato.html">高遠の歴史・文化と桜</a><a class="nav-item" href="14-food.html">信州の食</a><a class="nav-item" href="15-shopping.html">ショッピング</a><a class="nav-item" href="16-suwa-sake.html">諏訪の地酒</a></div>
                 <div class="nav-actions">
                     <a class="nav-home" href="index.html">【旅するオモダカ】トップページに戻る</a>
                     <a class="nav-stay" href="https://www.omodaka-okaya.com/" target="_blank" rel="noopener">OMODAKAに泊まる</a>
@@ -841,28 +858,28 @@ article[class^="event-photo-"] > p:first-of-type {
                         <h3>1. 諏訪湖祭湖上花火大会</h3>
                         <p>諏訪地方を代表する大規模な花火大会。湖上に設けられた打上台から花火が打ち上がり、諏訪湖ならではの水上スターマインや、山々に響き渡る音が迫力を生み出します。毎年8月15日に開催される夏の風物詩です。</p>
                         <p class="event-meta">2026年開催実績：8月15日（土）19:00開始。2027年の日程・観覧方法は主催者の発表をご確認ください。</p>
-                        <p class="source">公式情報：<a href="https://www.suwakanko.jp/story/hanabi-suwako/" target="_blank" rel="noopener">諏訪観光協会｜諏訪湖の花火</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://www.suwakanko.jp/story/hanabi-suwako/" target="_blank" rel="noopener">諏訪観光協会｜諏訪湖の花火</a></p>
                     </article>
                     <article class="event-photo-2 event-card">
                         <span class="area-label">7月下旬～8月下旬｜連夜の花火</span>
                         <h3>2. 諏訪湖サマーナイト花火</h3>
                         <p>夏の一定期間、諏訪湖畔で毎晩楽しめる花火です。音楽に合わせた約10分間の打ち上げが行われ、湖畔公園の芝生などから気軽に観覧できます。大規模大会の日とは違い、比較的ゆったりと夏の夜を楽しめるのが特徴です。</p>
                         <p class="event-meta">2026年開催実績：7月24日～8月23日（8月15日を除く）、毎晩20:30から約10分間。</p>
-                        <p class="source">公式情報：<a href="https://suwako-hanabi.com/smmr/overview/" target="_blank" rel="noopener">諏訪湖の花火｜サマーナイト花火</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://suwako-hanabi.com/smmr/overview/" target="_blank" rel="noopener">諏訪湖の花火｜サマーナイト花火</a></p>
                     </article>
                     <article class="event-photo-3 event-card">
                         <span class="area-label">4月｜春の花火</span>
                         <h3>3. 上諏訪温泉 春のウィークエンド花火</h3>
                         <p>桜の季節に合わせて行われる、春の期間限定花火です。2026年は4月10日から12日までの3日間、各日20:30から約3分間、諏訪湖上の初島から打ち上げられました。春の諏訪旅行や温泉宿での滞在に彩りを添えるイベントです。</p>
                         <p class="event-meta">2026年開催実績：4月10日（金）～12日（日）、各日20:30から約3分間。</p>
-                        <p class="source">公式情報：<a href="https://www.suwakanko.jp/news/2026/02/27-%E4%B8%8A%E8%AB%8F%E8%A8%AA%E6%B8%A9%E6%B3%89-%E6%98%A5%E3%81%AE%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89%E8%8A%B1%E7%81%AB-2026%F0%9F%8E%86%F0%9F%8C%B8/" target="_blank" rel="noopener">諏訪観光協会｜春のウィークエンド花火</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://www.suwakanko.jp/news/2026/02/27-%E4%B8%8A%E8%AB%8F%E8%A8%AA%E6%B8%A9%E6%B3%89-%E6%98%A5%E3%81%AE%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89%E8%8A%B1%E7%81%AB-2026%F0%9F%8E%86%F0%9F%8C%B8/" target="_blank" rel="noopener">諏訪観光協会｜春のウィークエンド花火</a></p>
                     </article>
                     <article class="event-photo-4 event-card">
                         <span class="area-label">9月～10月｜新作花火</span>
                         <h3>4. 全国新作花火チャレンジカップ</h3>
                         <p>全国の若手煙火師が、独創的な発想と技術を生かした新作花火を競うイベントです。2026年は9月に予選を複数日開催し、10月31日に優勝決定戦が行われました。伝統的な花火大会とはひと味違う、創作花火の競演を楽しめます。</p>
                         <p class="event-meta">2026年開催実績：予選9月5日・12日・19日・26日、優勝決定戦10月31日。</p>
-                        <p class="source">公式情報：<a href="https://suwako-hanabi.com/shinsaku/overview/" target="_blank" rel="noopener">諏訪湖の花火｜全国新作花火チャレンジカップ</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://suwako-hanabi.com/shinsaku/overview/" target="_blank" rel="noopener">諏訪湖の花火｜全国新作花火チャレンジカップ</a></p>
                     </article>
                 </div>
                 <div class="highlight-panel">
@@ -883,28 +900,28 @@ article[class^="event-photo-"] > p:first-of-type {
                         <h3>5. 岡谷花火まつり</h3>
                         <p>岡谷湖畔公園の多目的広場を会場に開催される、岡谷のお盆の花火イベントです。2026年は「諏訪湖おくり火」と同日に行われ、スカイランタンと花火の共演も企画されました。諏訪湖を望む広い会場で、夏の夜の催しを楽しめます。OMODAKAから会場までは徒歩約24分ですので、当日は徒歩でのお出かけをお勧めします。</p>
                         <p class="meta">2026年開催実績：8月16日（日）19:45頃から約30分間。会場：岡谷湖畔公園 多目的広場。</p>
-                        <p class="source">公式情報：<a href="https://okayacci.hp.peraichi.com/hanabimatsuri/" target="_blank" rel="noopener">岡谷花火まつり実行委員会</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://okayacci.hp.peraichi.com/hanabimatsuri/" target="_blank" rel="noopener">岡谷花火まつり実行委員会</a></p>
                     </article>
                     <article class="event-photo-6 detail">
                         <span class="area-label">10月｜下諏訪町</span>
                         <h3>6. しもすわに笑顔と元気を！花火大会</h3>
                         <p>下諏訪町の秋のイベントに合わせて開催される花火大会です。2026年は「しもすわ産業まつり」と同日の夜に、下諏訪みずべ公園をメイン会場として実施され、約2,800発の花火が夜空を彩りました。日中の産業まつりとあわせて、一日を通して下諏訪を楽しめます。</p>
                         <p class="meta">2026年開催実績：10月10日（土）18:30～19:10。打ち上げ場所は湖岸通り線沿いの3か所。</p>
-                        <p class="source">公式情報：<a href="https://cci.shimosuwa.nagano.jp/information/sponsorship/entry-246.html" target="_blank" rel="noopener" target="_blank" rel="noopener">下諏訪商工会議所｜しもすわ産業まつり・花火大会</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://cci.shimosuwa.nagano.jp/information/sponsorship/entry-246.html" target="_blank" rel="noopener" target="_blank" rel="noopener">下諏訪商工会議所｜しもすわ産業まつり・花火大会</a></p>
                     </article>
                     <article class="event-photo-7 detail">
                         <span class="area-label">毎年8月13日・14日｜岡谷市</span>
                         <h3>7. 岡谷太鼓まつり</h3>
                         <p>岡谷の夏を代表する市民祭で、名物「岡谷太鼓」を中心に市内一帯が祭りの熱気に包まれます。太鼓みこしや街なかパレード、流し踊りなどが行われ、夜のメーンステージでは、複数の太鼓連が一斉に打ち鳴らす「揃い打ち」がクライマックスを迎えます。約300人による大迫力の揃い打ちは、岡谷太鼓まつりならではの見どころです。OMODAKAから会場までは徒歩約25分ですので、祭りの雰囲気を楽しみながら、徒歩でのお出かけをお勧めします。</p>
                         <p class="meta">開催時期：毎年8月13日（宵祭り）・14日（本祭り）。会場：イルフプラザ広場周辺。</p>
-                        <p class="source">公式情報：<a href="https://okaya-taiko.jp/" target="_blank" rel="noopener">岡谷太鼓まつり公式サイト</a> ／ <a href="https://www.city.okaya.lg.jp/soshikikarasagasu/shogyokankoka/409/event_festival/6519.html" target="_blank" rel="noopener" target="_blank" rel="noopener">岡谷市｜岡谷太鼓まつり</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://okaya-taiko.jp/" target="_blank" rel="noopener">岡谷太鼓まつり公式サイト</a> ／ <a href="https://www.city.okaya.lg.jp/soshikikarasagasu/shogyokankoka/409/event_festival/6519.html" target="_blank" rel="noopener" target="_blank" rel="noopener">岡谷市｜岡谷太鼓まつり</a></p>
                     </article>
                     <article class="event-photo-8 detail">
                         <span class="area-label">毎年7月31日・8月1日｜下諏訪町</span>
                         <h3>8. 下諏訪 お舟祭り（諏訪大社下社遷座祭）</h3>
                         <p>お舟祭りは、諏訪大社下社の御霊代を春宮から秋宮へお遷しする、下社を代表する大祭です。7月31日の宵祭りでは、長持ちや神輿などのパレード、太鼓の演奏が町をにぎやかに彩ります。翌8月1日の本祭りでは、遷座の行列に続き、翁・媼の人形を乗せた大きな柴舟を氏子たちが春宮から秋宮まで曳行します。神事と地域の人々の熱気が一体となる、下諏訪ならではの伝統行事です。</p>
                         <p class="meta">開催時期：毎年7月31日（宵祭り）・8月1日（本祭り）。会場：諏訪大社下社春宮・秋宮周辺。</p>
-                        <p class="source">公式情報：<a href="https://shimosuwa.com/sightseeing/" target="_blank" rel="noopener">下諏訪温泉公式ホームページ｜観光名所・お舟祭り</a> ／ <a href="https://shimosuwaonsen.jp/event/18018/" target="_blank" rel="noopener">下諏訪の観光・旅行情報</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://shimosuwa.com/sightseeing/" target="_blank" rel="noopener">下諏訪温泉公式ホームページ｜観光名所・お舟祭り</a> ／ <a href="https://shimosuwaonsen.jp/event/18018/" target="_blank" rel="noopener">下諏訪の観光・旅行情報</a></p>
                     </article>
                 </div>
             </div>
@@ -921,28 +938,28 @@ article[class^="event-photo-"] > p:first-of-type {
                         <h3>9. 池の平花火ショー</h3>
                         <p>白樺高原の「花火ウィーク」の一環として、池の平リゾート周辺で開催される花火ショーです。2026年は8月1日から9日まで、リゾートローソン付近で19:30から約10分間行われました。</p>
                         <p class="event-meta">2026年開催実績：8月1日～9日、19:30から約10分間。</p>
-                        <p class="source">公式情報：<a href="https://www.ikenotaira-hotel.com/ikenotaira-hotel/lp/firework/" target="_blank" rel="noopener">池の平ホテル｜白樺高原 花火ウィーク</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://www.ikenotaira-hotel.com/ikenotaira-hotel/lp/firework/" target="_blank" rel="noopener">池の平ホテル｜白樺高原 花火ウィーク</a></p>
                     </article>
                     <article class="event-photo-10 event-card">
                         <span class="area-label">8月10日頃｜白樺湖</span>
                         <h3>10. 白樺湖夏祭り花火大会</h3>
                         <p>白樺湖畔で開催される夏の花火大会です。湖面に映る半円形の花火が見どころで、標高約1,400mの涼しい高原の空気とともに楽しめます。2026年は第52回として開催され、約1,500発が打ち上げられました。</p>
                         <p class="event-meta">2026年開催実績：8月10日（月）19:30～20:30、約1,500発。</p>
-                        <p class="source">公式情報：<a href="https://www.shirakabako.com/news/fireworks2026/" target="_blank" rel="noopener">白樺湖観光案内サイト</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://www.shirakabako.com/news/fireworks2026/" target="_blank" rel="noopener">白樺湖観光案内サイト</a></p>
                     </article>
                     <article class="event-photo-11 event-card">
                         <span class="area-label">8月11日頃｜女神湖</span>
                         <h3>11. 白樺高原花火大会</h3>
                         <p>標高約1,540mの女神湖畔で開催される花火大会です。湖に浮かべた筏から打ち上げる水上花火や、湖面に映る花火が特徴。御泉水太鼓の演奏や露店などもあり、高原の夏の夜を楽しめます。</p>
                         <p class="event-meta">2026年開催実績：8月11日（火・祝）、女神湖畔。花火打ち上げは20:30～21:00予定。</p>
-                        <p class="source">公式情報：<a href="https://shirakabakogen.jp/feature/feature-3606/" target="_blank" rel="noopener">信州たてしな観光協会｜白樺高原花火大会</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://shirakabakogen.jp/feature/feature-3606/" target="_blank" rel="noopener">信州たてしな観光協会｜白樺高原花火大会</a></p>
                     </article>
                     <article class="event-photo-12 event-card">
                         <span class="area-label">8月下旬｜原村</span>
                         <h3>12. 原村よいしょまつり 花火大会</h3>
                         <p>原村の夏祭りのフィナーレを飾る花火です。祭りではステージイベントや各種ブースなども行われ、地域の夏のにぎわいを楽しめます。2026年は8月22日に開催され、祭りの最後に花火大会が行われました。</p>
                         <p class="event-meta">2026年開催実績：8月22日（土）。会場：原小学校校庭・社会体育館周辺。</p>
-                        <p class="source">公式情報：<a href="https://www.vill.hara.lg.jp/docs/336891.html" target="_blank" rel="noopener" target="_blank" rel="noopener">原村公式サイト｜よいしょまつり開催案内</a></p>
+                        <p class="source"><span class="official-label">公式情報：</span><a href="https://www.vill.hara.lg.jp/docs/336891.html" target="_blank" rel="noopener" target="_blank" rel="noopener">原村公式サイト｜よいしょまつり開催案内</a></p>
                     </article>
                 </div>
             </div>
@@ -988,7 +1005,7 @@ article[class^="event-photo-"] > p:first-of-type {
                     <article class="tip-card"><h3>宿泊してゆっくり楽しむ</h3><p>花火大会の日は周辺道路や宿泊施設が混み合います。特に8月15日前後は早めの計画がおすすめです。高原の花火は夜間に冷え込むこともあるため、羽織るものを用意すると安心です。</p></article>
                 </div>
                 <div class="route-card">
-                    <span class="route-tag" style="color: #000000 !important;">OMODAKAから楽しむ花火の旅</span>
+                    <span class="route-tag">OMODAKAから楽しむ花火の旅</span>
                     <h3>花火の開催日に合わせて、諏訪エリアを巡る</h3>
                     <p>岡谷のOMODAKAを拠点に、諏訪湖畔の花火、岡谷・下諏訪の地域イベント、白樺湖・女神湖などの高原の花火を訪ねることができます。開催日によっては複数のイベントが近い日程に続くため、数日滞在して花火と周辺観光を組み合わせる楽しみ方もあります。</p>
                     <p>ただし、花火の打ち上げ場所や観覧会場、駐車場、交通規制はイベントごとに異なります。必ず各主催者の最新案内をご確認ください。</p>
