@@ -477,6 +477,74 @@ main > .hero {
 }
 </style>
 
+
+<style id="omd-mobile-detail-adjustments">
+/* Smartphone-only adjustments: keep desktop presentation unchanged. */
+@media (max-width: 800px) {
+    .detail-grid > .detail {
+        padding: 16px !important;
+        background-size: cover !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+    }
+    .detail-grid > .detail p:not(.meta):not(.source) {
+        line-height: 1.5 !important;
+        margin-top: 6px;
+        margin-bottom: 8px;
+    }
+    .detail-grid > .detail h3 {
+        line-height: 1.3 !important;
+        margin-top: 2px;
+        margin-bottom: 6px;
+    }
+}
+</style>
+
+
+<style id="omd-mobile-hero-title-adjustments">
+/* スマートフォンのみ：冒頭タイトルボックスの背景と紹介文を調整 */
+@media (max-width: 800px) {
+    main > .hero {
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        display: block !important;
+        box-sizing: border-box !important;
+        padding: 34px 0 26px !important;
+        background-size: cover, cover !important;
+        background-position: center center, center center !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+    main > .hero > .wrap {
+        width: 100%;
+        max-width: none;
+        padding-left: 16px;
+        padding-right: 16px;
+        transform: none !important;
+    }
+    main > .hero .eyebrow {
+        line-height: 1.25;
+    }
+    main > .hero h1 {
+        line-height: 1.12;
+        margin: 6px 0 8px;
+    }
+    main > .hero .lead {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.45;
+        overflow: visible;
+        display: block;
+        -webkit-line-clamp: unset;
+        line-clamp: unset;
+        max-height: none;
+    }
+}
+</style>
+
 </body>
 
 </html>

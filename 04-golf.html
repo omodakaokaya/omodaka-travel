@@ -546,6 +546,55 @@ main > .hero > .wrap {
     font-weight: 300 !important;
 }
 </style>
+
+<style id="omd-mobile-hero-title-adjustments">
+/* スマートフォンのみ：冒頭タイトルボックスの高さ・紹介文・背景画像を調整 */
+@media (max-width: 800px) {
+    main > .hero {
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        display: block !important;
+        box-sizing: border-box !important;
+        padding: 32px 0 24px !important;
+        background-size: cover, cover !important;
+        background-position: center center, center center !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+
+    main > .hero > .wrap {
+        width: 100%;
+        max-width: none;
+        padding-left: 16px;
+        padding-right: 16px;
+        transform: none !important;
+    }
+
+    main > .hero .eyebrow {
+        line-height: 1.25;
+    }
+
+    main > .hero h1 {
+        line-height: 1.12;
+        margin: 6px 0 8px;
+    }
+
+    main > .hero .lead {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.4;
+        overflow: visible;
+        display: block;
+        -webkit-line-clamp: unset;
+        line-clamp: unset;
+        max-height: none;
+    }
+}
+</style>
+
 </body>
 
 </html>

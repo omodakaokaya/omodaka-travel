@@ -419,6 +419,17 @@ main > .hero {
 .travel-category-nav .nav-actions .nav-stay:focus-visible { outline:2px solid #e0ad63; outline-offset:4px; }
 
 </style>
+
+<style id="onsen-mobile-hero-lead-thin">
+/* タイトルボックス内の紹介文だけを細い文字にする（スマートフォン表示） */
+@media (max-width: 800px) {
+    main > .hero .lead,
+    main > .hero .lead strong {
+        font-weight: 300 !important;
+    }
+}
+</style>
+
 </head>
 <body>
 <header>
@@ -590,5 +601,58 @@ main > .hero {
 <footer>
 <div class="wrap">OMODAKA｜一棟貸切の宿｜長野県岡谷市</div>
 </footer>
+
+<style id="omd-mobile-06-onsen-layout">
+/* スマートフォンのみ：冒頭タイトルボックスの高さを本文に合わせる */
+@media (max-width: 800px) {
+    main > .hero {
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 42px 0 38px !important;
+        box-sizing: border-box !important;
+        overflow: visible !important;
+        background-size: cover, cover !important;
+        background-position: center center, center center !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+
+    main > .hero > .wrap {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    main > .hero .eyebrow {
+        line-height: 1.35;
+    }
+
+    main > .hero h1 {
+        line-height: 1.15;
+        margin: 7px 0 9px;
+    }
+
+    main > .hero .lead {
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+    /* 各紹介ボックス：紹介文の行間を圧縮 */
+    .detail-grid > .detail p,
+    .grid > .card p {
+        line-height: 1.5;
+    }
+
+    /* 背景写真を横方向に広く見せ、カードの左右まで表示 */
+    .detail-grid > .detail,
+    .grid > .card {
+        background-size: 100% 100% !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+}
+</style>
+
 </body>
 </html>

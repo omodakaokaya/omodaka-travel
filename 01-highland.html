@@ -236,6 +236,23 @@ main > .hero {
 }
 </style>
 
+<style id="omd-mobile-detail-compact">
+/* スマートフォン表示のみ：紹介ボックスの高さを抑え、背景画像の横方向を見やすくする。
+   PC表示のレイアウト・文字・背景画像設定には影響させない。 */
+@media (max-width: 800px) {
+    .detail-grid > .detail {
+        padding: 16px !important;
+    }
+    .detail-grid > .detail > p:not(.meta):not(.source) {
+        line-height: 1.5 !important;
+    }
+    .detail-grid > .detail h3 {
+        line-height: 1.35 !important;
+    }
+}
+</style>
+
+
 </head>
 
 <body>
@@ -415,6 +432,42 @@ main > .hero {
             OMODAKA｜一棟貸切の宿｜長野県岡谷市
         </div>
     </footer>
+
+<style id="omd-mobile-hero-title-adjustments">
+/* スマートフォンのみ：冒頭タイトルボックスの背景画像と全文表示を調整 */
+@media (max-width: 800px) {
+    main > .hero {
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        display: block !important;
+        box-sizing: border-box !important;
+        padding: 42px 0 34px !important;
+        background-size: cover, cover !important;
+        background-position: center top, center top !important;
+        background-repeat: no-repeat !important;
+    }
+    main > .hero > .wrap {
+        width: 100%;
+        max-width: none;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    main > .hero .lead {
+        width: 100%;
+        max-width: none;
+        font-size: 16px;
+        line-height: 1.65;
+        overflow: visible;
+        display: block;
+        -webkit-line-clamp: unset;
+        line-clamp: unset;
+        max-height: none;
+    }
+}
+</style>
+
 </body>
 
 </html>

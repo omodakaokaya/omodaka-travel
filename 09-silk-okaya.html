@@ -831,6 +831,31 @@ main > .hero .source {
             OMODAKA｜一棟貸切の宿｜長野県岡谷市
         </div>
     </footer>
+<style id="omd-09-mobile-display-adjustments">
+/* スマートフォン専用調整：PC表示には影響させない */
+@media (max-width: 800px) {
+    /* 冒頭タイトルボックス：写真を判読しやすい明るさにする */
+    main > .hero {
+        background-image:
+            linear-gradient(180deg, rgba(5, 8, 7, 0.12), rgba(5, 8, 7, 0.08)),
+            var(--hero-photo) !important;
+        background-size: cover, 100% auto !important;
+        background-position: center center, center top !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+
+    /* 各紹介ボックス：行間を詰め、背景写真の左右を広く表示 */
+    .detail-grid > .detail {
+        line-height: 1.5 !important;
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+    }
+    .detail-grid > .detail p {
+        line-height: 1.5 !important;
+    }
+}
+</style>
 </body>
 
 </html>
