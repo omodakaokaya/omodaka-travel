@@ -824,6 +824,29 @@ article[class^="event-photo-"] > p:first-of-type {
         .route-card .route-tag { color: #000 !important; }
 
     </style>
+
+<style id="omd-10-mobile-boxes-7-8-compact">
+/* スマートフォン：7・8番目の紹介ボックスの行間と余白を詰めて高さを抑える */
+@media (max-width: 800px) {
+    main .detail-grid > article.event-photo-7.detail,
+    main .detail-grid > article.event-photo-8.detail {
+        padding: 16px !important;
+    }
+
+    main .detail-grid > article.event-photo-7.detail p,
+    main .detail-grid > article.event-photo-8.detail p {
+        line-height: 1.45 !important;
+        margin-top: 6px !important;
+        margin-bottom: 6px !important;
+    }
+
+    main .detail-grid > article.event-photo-7.detail .source,
+    main .detail-grid > article.event-photo-8.detail .source {
+        margin-top: 8px !important;
+    }
+}
+</style>
+
 </head>
 <body>
     <header><div class="wrap"><nav><div class="brand">OMODAKA</div></nav></div></header>
@@ -1032,5 +1055,53 @@ article[class^="event-photo-"] > p:first-of-type {
 
 
     <footer><div class="wrap">OMODAKA｜一棟貸切の宿｜長野県岡谷市</div></footer>
+
+<style id="omd-10-mobile-display-adjustments">
+/* スマートフォン専用調整：PC表示には影響させない */
+@media (max-width: 800px) {
+    /* 冒頭タイトルボックス：紹介文全体を表示し、文章量に合わせて高さを調整 */
+    main > .hero.fireworks-hero {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 34px 0 30px !important;
+        display: block !important;
+        overflow: visible !important;
+        box-sizing: border-box !important;
+        background-size: cover, cover !important;
+        background-position: center center, center center !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+    main > .hero.fireworks-hero > .wrap {
+        width: 100%;
+        padding-left: 22px;
+        padding-right: 22px;
+        transform: none !important;
+    }
+    main > .hero.fireworks-hero .lead {
+        line-height: 1.5 !important;
+        margin-top: 8px;
+        margin-bottom: 0;
+    }
+    main > .hero.fireworks-hero .intro-panel {
+        line-height: 1.5 !important;
+        margin-top: 14px;
+        padding: 12px 14px;
+        transform: none !important;
+    }
+
+    /* 各紹介ボックス：行間を詰め、背景写真を横方向に広く表示 */
+    .event-grid > .event-card {
+        line-height: 1.5 !important;
+        background-size: 100% auto !important;
+        background-position: center top !important;
+        background-repeat: no-repeat !important;
+    }
+    .event-grid > .event-card p {
+        line-height: 1.5 !important;
+    }
+}
+</style>
+
 </body>
 </html>

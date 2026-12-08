@@ -645,6 +645,73 @@ main > .hero {
     }
 }
 </style>
+
+<style id="suwa-sake-mobile-hero-content-fit">
+/* Smartphone only: let the title box grow to show all introductory text. */
+@media (max-width: 800px) {
+    main > .hero {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding-top: 60px !important;
+        padding-bottom: 48px !important;
+        align-items: stretch !important;
+        justify-content: center !important;
+    }
+
+    main > .hero > .wrap {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    main > .hero .lead,
+    main > .hero .notice,
+    main > .hero .notice strong {
+        font-weight: 300 !important;
+    }
+
+    main > .hero .lead {
+        line-height: 1.8;
+    }
+
+    main > .hero .notice {
+        line-height: 1.8;
+    }
+}
+</style>
+
+
+<style id="suwa-sake-gokura-panel-background-adjustment">
+/* Reduce the final Suwa Five Breweries panel photo to 80% and align it to the right. */
+.gokura-panel {
+    background-size: 80% auto !important;
+    background-position: right center !important;
+    background-repeat: no-repeat !important;
+}
+</style>
+
+
+<style id="suwa-sake-gokura-background-right-half">
+/* Show only the right half of the original image, enlarged to the panel width. */
+.gokura-panel {
+    background-size: 200% auto !important;
+    background-position: right center !important;
+    background-repeat: no-repeat !important;
+}
+</style>
+
+
+<style id="omd-16-mobile-hero-photo-bottom-aligned">
+/* スマートフォン表示：冒頭タイトルボックスの写真レイヤーを下端に揃える */
+@media (max-width: 800px) {
+    main > .hero {
+        background-position: center center, center bottom !important;
+    }
+}
+</style>
+
 </head>
 <body>
     <header>

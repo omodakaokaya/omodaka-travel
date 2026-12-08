@@ -53,6 +53,44 @@ main > .hero {
 }
 </style>
 
+
+<style id="omd-index-hero-description-refinement">
+/* 冒頭タイトルボックス：説明文を細め、全文が収まる高さにする */
+main > .hero {
+    height: auto !important;
+    min-height: 560px !important;
+    max-height: none !important;
+    align-items: center !important;
+    overflow: visible !important;
+}
+main > .hero .hero-content {
+    padding: 48px 0 92px !important;
+}
+main > .hero .hero p {
+    font-weight: 300 !important;
+    font-size: 18px !important;
+    line-height: 1.65 !important;
+    text-shadow: 0 1px 2px rgba(0,0,0,.28) !important;
+}
+@media (max-width: 800px) {
+    main > .hero {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        align-items: center !important;
+        overflow: visible !important;
+    }
+    main > .hero .hero-content {
+        padding: 42px 0 88px !important;
+    }
+    main > .hero .hero p {
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+        font-weight: 300 !important;
+    }
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap"><nav><div class="brand">OMODAKA</div></nav></div></header>

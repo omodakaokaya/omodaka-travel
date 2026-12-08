@@ -828,6 +828,62 @@ main > .hero .notice {
             OMODAKA｜一棟貸切の宿｜長野県岡谷市
         </div>
     </footer>
+
+<style id="omd-11-mobile-display-adjustments">
+/* スマートフォン専用調整：PC表示設定は維持 */
+@media (max-width: 800px) {
+    /* 冒頭タイトルボックス：文章量に合わせて高さを自動調整 */
+    main > .hero {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 32px 0 30px !important;
+        overflow: visible !important;
+        display: block !important;
+        box-sizing: border-box !important;
+        background-size: cover, cover !important;
+        background-position: center center, center center !important;
+        background-repeat: no-repeat, no-repeat !important;
+    }
+    main > .hero > .wrap {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 22px !important;
+        padding-right: 22px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        transform: none !important;
+    }
+    main > .hero .lead {
+        font-size: 16px !important;
+        line-height: 1.45 !important;
+        margin-top: 8px !important;
+        margin-bottom: 10px !important;
+    }
+    /* 2段目「実は、…だったのです」は小さめ・細めに */
+    main > .hero .lead:nth-of-type(2) {
+        font-size: 13px !important;
+        font-weight: 400 !important;
+        line-height: 1.45 !important;
+    }
+    /* 3段目の案内文はスマートフォン表示から除外 */
+    main > .hero .notice {
+        display: none !important;
+    }
+
+    /* 各紹介ボックス：スマートフォンでは縦長にトリミングし、ボックス全体を写真でカバー */
+    .detail-grid > .detail {
+        line-height: 1.5 !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+    .detail-grid > .detail p {
+        line-height: 1.5 !important;
+    }
+}
+</style>
+
 </body>
 
 </html>
